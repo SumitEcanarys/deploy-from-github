@@ -1,0 +1,2 @@
+Learning GitHub Codespaces lifecycle.
+Practice: Create, Connect, Save, Stop, Restart, Rebuild and Delete.
